@@ -1,62 +1,72 @@
-<!-- Картинки собираются скриптом scripts/build.py — правьте тексты там, а не в SVG. -->
+<div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <img src="./assets/hero-light.svg" width="100%" alt="DaPro Studio — цифровые продукты от идеи до запуска: сайты, мобильные приложения, серверная часть и сервисы на нейросетях. Бишкек, Кыргызстан.">
-</picture>
+<img src="./logo.png" width="84" alt="Логотип DaPro Studio">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-products-dark.svg">
-  <img src="./assets/h-products-light.svg" width="100%" alt="01 — Продукты: свои сервисы">
-</picture>
+# DaPro Studio
 
-<a href="https://video.dapro.studio">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/product-video-dark.svg">
-  <img src="./assets/product-video-light.svg" width="100%" alt="DaPro Video — пишете историю, сервис сам рисует героев, озвучивает и собирает короткий мультфильм для Shorts, Reels и TikTok. video.dapro.studio">
-</picture>
-</a>
+**Цифровые продукты от идеи до запуска**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/product-kitep-dark.svg">
-  <img src="./assets/product-kitep-light.svg" width="100%" alt="Эл-Китеп — электронная библиотека: каталог с поиском, читалка с закладками и заметками, задания для студентов. Веб, iOS и Android, панель библиотеки.">
-</picture>
+Сайты, мобильные приложения, серверная часть и сервисы на нейросетях.<br>
+Студия разработки из Бишкека.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-services-dark.svg">
-  <img src="./assets/h-services-light.svg" width="100%" alt="02 — Услуги: разработка на заказ">
-</picture>
+[dapro.studio](https://dapro.studio) &nbsp;·&nbsp; [info@dapro.studio](mailto:info@dapro.studio) &nbsp;·&nbsp; Бишкек, Кыргызстан
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/services-dark.svg">
-  <img src="./assets/services-light.svg" width="100%" alt="Сайты и веб-сервисы; мобильные приложения для iOS и Android; серверная часть и API; нейросети в продукте.">
-</picture>
+</div>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-process-dark.svg">
-  <img src="./assets/h-process-light.svg" width="100%" alt="03 — Процесс: как мы работаем">
-</picture>
+<br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/process-dark.svg">
-  <img src="./assets/process-light.svg" width="100%" alt="1. Разбираемся в задаче. 2. Проектируем и оцениваем. 3. Разрабатываем по этапам. 4. Запускаем и развиваем.">
-</picture>
+## Продукты
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-stack-dark.svg">
-  <img src="./assets/h-stack-light.svg" width="100%" alt="04 — Технологии: на чём пишем">
-</picture>
+Делаем для себя так же, как для заказчиков.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-  <img src="./assets/stack-light.svg" width="100%" alt="TypeScript, React, Next.js, React Native, Expo, Go, Python, PostgreSQL, Docker, Linux, GitHub Actions.">
-</picture>
+### [DaPro Video ↗](https://video.dapro.studio)
 
-<a href="mailto:info@dapro.studio">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/cta-dark.svg">
-  <img src="./assets/cta-light.svg" width="100%" alt="Есть идея или задача? Напишите на info@dapro.studio — предложим решение, сроки и стоимость.">
-</picture>
-</a>
+Пишете историю — сервис рисует героев, озвучивает их и собирает короткий мультфильм для Shorts, Reels и TikTok.
 
-<p align="center"><sub>DaPro Studio · Бишкек, Кыргызстан · <a href="mailto:info@dapro.studio">info@dapro.studio</a></sub></p>
+### Эл-Китеп
+
+Электронная библиотека: каталог с поиском, читалка с закладками и заметками, задания для студентов.<br>
+`Веб` `iOS` `Android` `Панель библиотеки`
+
+<br>
+
+## Услуги
+
+Одна команда — от первой встречи до запуска и поддержки.
+
+| Направление | Что делаем |
+| :-- | :-- |
+| **Сайты и веб-сервисы** | Личные кабинеты, админки, сервисы с оплатой |
+| **Мобильные приложения** | iOS и Android сразу — от прототипа до магазинов |
+| **Серверная часть** | API, базы данных, интеграции и платежи |
+| **Нейросети** | Картинки, голос и видео внутри вашего продукта |
+
+<br>
+
+## Как мы работаем
+
+1. **Разбираемся** — цели, сроки и бюджет на первой встрече.
+2. **Проектируем** — прототип экранов и честная оценка.
+3. **Разрабатываем** — по этапам, с показом результата по ходу.
+4. **Запускаем** — выкладываем, следим и развиваем дальше.
+
+<br>
+
+## Технологии
+
+| Область | На чём пишем |
+| :-- | :-- |
+| **Интерфейсы** | `TypeScript` `React` `Next.js` `TanStack` `GraphQL` |
+| **Мобильные** | `React Native` `Flutter` |
+| **Сервер** | `Go` `Python` `FastAPI` `Node.js` `PHP` `WebSocket` |
+| **Нейросети** | `OpenAI` `Claude` `Hugging Face` `PyTorch` |
+| **Данные** | `PostgreSQL` `Redis` `MinIO` `RabbitMQ` |
+| **Запуск** | `Docker` `Nginx` `GitHub Actions` `Sentry` |
+| **Виртуализация** | `Proxmox` `VMware ESXi` |
+| **Боты** | `Telegram` `aiogram` |
+
+<br>
+
+## Связаться
+
+Есть идея или задача? Напишите на **[info@dapro.studio](mailto:info@dapro.studio)** — ответим в течение рабочего дня, предложим решение, сроки и стоимость.
