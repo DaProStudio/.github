@@ -6,17 +6,22 @@
 Каждый блок — в двух вариантах, для светлой и тёмной темы GitHub.
 
 Запуск: python3 scripts/build.py  → файлы в profile/assets/
+Нужен fonttools (pip install fonttools) — им в картинки вшивается шрифт Inter.
+Логотип — scripts/logo.png, шрифты — scripts/fonts/ (лицензия OFL, см. OFL.txt).
 """
 import base64
+import html
+import io
 import math
 import os
+import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "profile", "assets")
 LOGO = os.path.join(ROOT, "scripts", "logo.png")
 
 W = 1280
-FONT = "Inter, 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+FONT = "DPInter, Inter, 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
 MONO = "'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace"
 
 # Пастельные цвета сферы — смягчённое кольцо логотипа.
@@ -37,6 +42,7 @@ THEMES = {
 
 BASE_STYLE = f"""
   text {{ font-family: {FONT}; }}
+  .disp {{ font-family: DPInterDisplay, {FONT}; }}
   .mono {{ font-family: {MONO}; }}
   @keyframes spin {{ to {{ transform: rotate(360deg); }} }}
   @keyframes wave {{ 0%,100% {{ transform: scaleY(.35); }} 50% {{ transform: scaleY(1); }} }}
@@ -51,15 +57,72 @@ def esc(s):
     return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
 
+# ───────────────────────── шрифт Inter ─────────────────────────
+# Картинки на GitHub не могут грузить шрифты по ссылке, поэтому в каждую SVG
+# вшивается урезанный Inter: только те буквы, что в ней есть. Нужен fonttools
+# (pip install fonttools); без него картинки соберутся на системном шрифте.
+FONTS_DIR = os.path.join(ROOT, "scripts", "fonts")
+FACES = {  # (семейство, вес) → файл
+    ("DPInter", "400"): "Inter-Regular.ttf",
+    ("DPInter", "500"): "Inter-Medium.ttf",
+    ("DPInter", "600"): "Inter-SemiBold.ttf",
+    ("DPInterDisplay", "600"): "InterDisplay-SemiBold.ttf",
+}
+_TEXT_RE = re.compile(r'<text\b([^>]*)>(.*?)</text>', re.S)
+
+
+def _subset_face(path, chars):
+    from fontTools import subset
+    from fontTools.ttLib import TTFont
+
+    opts = subset.Options()
+    opts.flavor = "woff"
+    opts.hinting = False
+    opts.layout_features = ["kern", "liga", "calt"]
+    opts.name_IDs = []
+    opts.notdef_outline = True
+    font = TTFont(path)
+    sub = subset.Subsetter(opts)
+    sub.populate(text=chars)
+    sub.subset(font)
+    buf = io.BytesIO()
+    font.flavor = "woff"
+    font.save(buf)
+    return base64.b64encode(buf.getvalue()).decode()
+
+
+def embed_fonts(doc):
+    try:
+        import fontTools  # noqa: F401
+    except ImportError:
+        return doc
+    need = {}
+    for attrs, content in _TEXT_RE.findall(doc):
+        if 'class="mono"' in attrs:
+            continue
+        weight = re.search(r'font-weight="(\d+)"', attrs).group(1)
+        fam = "DPInterDisplay" if 'class="disp"' in attrs and weight == "600" else "DPInter"
+        need.setdefault((fam, weight), set()).update(html.unescape(content))
+    faces = ""
+    for (fam, weight), chars in sorted(need.items()):
+        data = _subset_face(os.path.join(FONTS_DIR, FACES[(fam, weight)]), "".join(sorted(chars)))
+        faces += (f"  @font-face {{ font-family: '{fam}'; font-weight: {weight}; "
+                  f"src: url(data:font/woff;base64,{data}) format('woff'); }}\n")
+    return doc.replace("<style>", "<style>\n" + faces, 1)
+
+
 def svg(w, h, body, defs="", style=""):
-    return (
+    doc = (
         f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
         f'width="{w}" height="{h}" viewBox="0 0 {w} {h}" fill="none">\n'
         f"<style>{BASE_STYLE}{style}</style>\n<defs>{defs}</defs>\n{body}\n</svg>\n"
     )
+    return embed_fonts(doc)
 
 
 def txt(x, y, s, size, color, weight=400, anchor="start", ls=0, cls="", extra=""):
+    if not cls and size >= 32:
+        cls = "disp"
     c = f' class="{cls}"' if cls else ""
     return (
         f'<text x="{x}" y="{y}"{c} font-size="{size}" font-weight="{weight}" fill="{color}" '
