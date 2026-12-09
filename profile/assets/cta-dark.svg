@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="440" viewBox="0 0 1280 440" fill="none">
+<style>
+  text { font-family: Inter, 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @keyframes wave { 0%,100% { transform: scaleY(.35); } 50% { transform: scaleY(1); } }
+  @keyframes play { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  @keyframes pulse { 0%,100% { opacity: .4; } 50% { opacity: 1; } }
+  .pulse { animation: pulse 2.4s ease-in-out infinite; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+.o2r { transform-box: view-box; transform-origin: 640px 108px; animation: spin 24s linear infinite; }</style>
+<defs>
+<clipPath id="clip"><rect width="1280" height="440" rx="28"/></clipPath>
+<radialGradient id="spot" cx="0.5" cy="0" r="0.8"><stop offset="0" stop-color="#ffffff" stop-opacity="0.07"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+
+<clipPath id="o2c"><circle cx="640" cy="108" r="52"/></clipPath>
+<filter id="o2b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14.6"/></filter>
+<filter id="o2g" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="23.4"/></filter>
+<radialGradient id="o2h" cx="0.35" cy="0.25" r="0.75"><stop offset="0" stop-color="#ffffff" stop-opacity="0.28"/><stop offset="0.6" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+<radialGradient id="o2s" cx="0.5" cy="0.5" r="0.5"><stop offset="0.82" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".14"/></radialGradient>
+</defs>
+
+<g clip-path="url(#clip)">
+  <rect width="1280" height="440" fill="#08090a"/>
+  <rect width="1280" height="440" fill="url(#spot)"/>
+  
+<g opacity="0.55" filter="url(#o2g)"><circle cx="627.0" cy="108" r="41.6" fill="#8fc8f6"/><circle cx="655.6" cy="118.4" r="36.4" fill="#f3a9cf"/></g>
+<g clip-path="url(#o2c)">
+  <circle cx="640" cy="108" r="52" fill="#b7a3f3"/>
+  <g class="o2r" filter="url(#o2b)"><circle cx="666.0" cy="108.0" r="32.2" fill="#8fc8f6"/><circle cx="648.0" cy="132.7" r="32.2" fill="#b7a3f3"/><circle cx="619.0" cy="123.3" r="32.2" fill="#f3a9cf"/><circle cx="619.0" cy="92.7" r="32.2" fill="#ffc59b"/><circle cx="648.0" cy="83.3" r="32.2" fill="#a8e3c6"/></g>
+  <circle cx="640" cy="108" r="52" fill="url(#o2h)"/>
+  <circle cx="640" cy="108" r="52" fill="url(#o2s)"/>
+</g>
+</g>
+<rect x="0.5" y="0.5" width="1279" height="439" rx="28" stroke="#202124"/>
+<text x="640" y="238" font-size="56" font-weight="600" fill="#f7f8f8" text-anchor="middle" letter-spacing="-2" >Расскажите о задаче</text>
+<text x="640" y="284" font-size="21" font-weight="400" fill="#8a8f98" text-anchor="middle" letter-spacing="-0.2" >Ответим, предложим решение, сроки и стоимость.</text>
+<rect x="522" y="318" width="236" height="56" rx="28" fill="#f7f8f8"/>
+<text x="640" y="352" font-size="19" font-weight="600" fill="#08090a" text-anchor="middle" letter-spacing="-0.2" >Написать нам  →</text>
+<text x="640" y="408" class="mono" font-size="15" font-weight="500" fill="#55595f" text-anchor="middle" letter-spacing="1" >info@dapro.studio</text>
+
+</svg>

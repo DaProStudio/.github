@@ -1,43 +1,62 @@
-<div align="center">
+<!-- Картинки собираются скриптом scripts/build.py — правьте тексты там, а не в SVG. -->
 
-<img src="https://avatars.githubusercontent.com/u/151865298?v=4" width="96" alt="DaPro Studio" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <img src="./assets/hero-light.svg" width="100%" alt="DaPro Studio — цифровые продукты от идеи до запуска: сайты, мобильные приложения, серверная часть и сервисы на нейросетях. Бишкек, Кыргызстан.">
+</picture>
 
-# DaPro Studio
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-products-dark.svg">
+  <img src="./assets/h-products-light.svg" width="100%" alt="01 — Продукты: свои сервисы">
+</picture>
 
-**Делаем веб-сервисы, мобильные приложения и собственные продукты.**
-Бишкек, Кыргызстан
+<a href="https://video.dapro.studio">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/product-video-dark.svg">
+  <img src="./assets/product-video-light.svg" width="100%" alt="DaPro Video — пишете историю, сервис сам рисует героев, озвучивает и собирает короткий мультфильм для Shorts, Reels и TikTok. video.dapro.studio">
+</picture>
+</a>
 
-[Сайт](https://dapro.studio) · [DaPro Video](https://video.dapro.studio) · [info@dapro.studio](mailto:info@dapro.studio)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/product-kitep-dark.svg">
+  <img src="./assets/product-kitep-light.svg" width="100%" alt="Эл-Китеп — электронная библиотека: каталог с поиском, читалка с закладками и заметками, задания для студентов. Веб, iOS и Android, панель библиотеки.">
+</picture>
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-services-dark.svg">
+  <img src="./assets/h-services-light.svg" width="100%" alt="02 — Услуги: разработка на заказ">
+</picture>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/services-dark.svg">
+  <img src="./assets/services-light.svg" width="100%" alt="Сайты и веб-сервисы; мобильные приложения для iOS и Android; серверная часть и API; нейросети в продукте.">
+</picture>
 
-### Наши продукты
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-process-dark.svg">
+  <img src="./assets/h-process-light.svg" width="100%" alt="03 — Процесс: как мы работаем">
+</picture>
 
-| | |
-|---|---|
-| 🎬 **[DaPro Video](https://video.dapro.studio)** | Сервис коротких 2D-роликов: пишете историю — получаете готовое видео с героями, озвучкой и музыкой. Свой движок анимации. |
-| 📚 **Эл-Китеп** | Электронно-библиотечная система: веб-читалка, мобильное приложение и панель для библиотек. |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/process-dark.svg">
+  <img src="./assets/process-light.svg" width="100%" alt="1. Разбираемся в задаче. 2. Проектируем и оцениваем. 3. Разрабатываем по этапам. 4. Запускаем и развиваем.">
+</picture>
 
-### Что мы делаем на заказ
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-stack-dark.svg">
+  <img src="./assets/h-stack-light.svg" width="100%" alt="04 — Технологии: на чём пишем">
+</picture>
 
-- **Сайты и веб-сервисы** — от сайта учебного заведения до личных кабинетов и платёжных систем
-- **Мобильные приложения** — iOS и Android
-- **Серверная часть и API** — надёжный бэкенд, интеграции, приём оплаты
-- **Панели управления** — удобные админки для команды заказчика
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <img src="./assets/stack-light.svg" width="100%" alt="TypeScript, React, Next.js, React Native, Expo, Go, Python, PostgreSQL, Docker, Linux, GitHub Actions.">
+</picture>
 
-### Чем работаем
+<a href="mailto:info@dapro.studio">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cta-dark.svg">
+  <img src="./assets/cta-light.svg" width="100%" alt="Есть идея или задача? Напишите на info@dapro.studio — предложим решение, сроки и стоимость.">
+</picture>
+</a>
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
-### Связаться
-
-Есть задача или идея? Пишите на **[info@dapro.studio](mailto:info@dapro.studio)** — ответим и предложим решение.
+<p align="center"><sub>DaPro Studio · Бишкек, Кыргызстан · <a href="mailto:info@dapro.studio">info@dapro.studio</a></sub></p>

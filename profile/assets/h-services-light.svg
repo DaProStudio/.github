@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="170" viewBox="0 0 1280 170" fill="none">
+<style>
+  text { font-family: Inter, 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @keyframes wave { 0%,100% { transform: scaleY(.35); } 50% { transform: scaleY(1); } }
+  @keyframes play { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  @keyframes pulse { 0%,100% { opacity: .4; } 50% { opacity: 1; } }
+  .pulse { animation: pulse 2.4s ease-in-out infinite; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs></defs>
+
+<text x="0" y="70" class="mono" font-size="14" font-weight="500" fill="#a6a8ad" text-anchor="start" letter-spacing="2.2" >02</text>
+<text x="34" y="70" class="mono" font-size="14" font-weight="500" fill="#6b6d72" text-anchor="start" letter-spacing="2.2" >УСЛУГИ</text>
+<text x="-2" y="132" font-size="46" font-weight="600" fill="#0b0b0c" text-anchor="start" letter-spacing="-1.6" >Разработка на заказ</text>
+<text x="1280" y="104" font-size="19" font-weight="400" fill="#6b6d72" text-anchor="end" letter-spacing="-0.1" >Одна команда от первой встречи</text><text x="1280" y="132" font-size="19" font-weight="400" fill="#6b6d72" text-anchor="end" letter-spacing="-0.1" >до запуска и поддержки.</text>
+</svg>
