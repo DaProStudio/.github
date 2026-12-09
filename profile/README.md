@@ -35,7 +35,7 @@
 Одна команда — от первой встречи до запуска и поддержки.
 
 <table>
-<tr>
+<tbody><tr>
 <td align="center" valign="top" width="25%">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="./figures/web-dark.svg">
@@ -68,8 +68,8 @@
 <br><b>Нейросети</b>
 <br><sub>Картинки, голос и видео внутри вашего продукта</sub>
 </td>
-</tr>
-<tr>
+</tr></tbody>
+<tbody><tr>
 <td align="center" valign="top" width="25%">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="./figures/bots-dark.svg">
@@ -102,7 +102,7 @@
 <br><b>Поддержка и доработка</b>
 <br><sub>Разберёмся в готовом проекте, исправим и будем развивать</sub>
 </td>
-</tr>
+</tr></tbody>
 </table>
 
 <br>
